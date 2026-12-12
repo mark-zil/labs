@@ -19,3 +19,4 @@ Task notes:
 - the command won't create ```/tmp2/file_errors``` file, because ```/tmp1``` doesn't exist and shell cannot create a file in a folder that doesn't exist
 - the shell reports redirection error and cancels execution of ```ls```
 - file ```/tmp/file_list``` will be empty 
+
